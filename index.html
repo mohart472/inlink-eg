@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inlink-EG — حلول برمجية</title>
+<meta name="description" content="برنامج الحسابات والإدارة الشامل. يشتغل أونلاين وأوفلاين، مع دعم واتساب ومتابعة شهرية وخدمات ما بعد البيع.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div dir="rtl" class="div-1">
+
+
+<header class="header-1">
+  <a href="#top" class="a-1">
+    <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#0E7C7B"/><path d="M14 22l8-8M13 17l-2 2a4 4 0 005.7 5.7l2-2M23 19l2-2a4 4 0 00-5.7-5.7l-2 2" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span class="span-1" dir="ltr">Inlink-EG</span>
+  </a>
+  <nav aria-label="التنقل" class="nav-1">
+    <a href="#top" class="a-2">الرئيسية</a>
+    <a href="#services" class="a-2">الخدمات</a>
+    <a href="#products" class="a-2">منتجاتنا</a>
+    <a href="#partners" class="a-2">شركاء النجاح</a>
+    <a href="#guide" class="a-2">دليل الاستخدام</a>
+    <a href="#blog" class="a-2">المدونة</a>
+    <a href="#contact" class="a-3">اتصل بنا</a>
+  </nav>
+</header>
+
+
+<section id="top" class="section-1">
+  <div class="div-2">
+    <span class="span-2">حلول برمجية مصرية</span>
+    <h1 class="h1-1">برنامج الحسابات والإدارة الشامل لشغلك</h1>
+    <p class="p-1">كل حسابات محلك وشركتك في برنامج واحد. يشتغل أونلاين وأوفلاين، ومعاك فريق دعم يتابعك كل شهر وبعد البيع.</p>
+    <div class="div-3">
+      <a href="#contact" data-wa class="a-4">اطلب البرنامج</a>
+      <a href="#products" class="a-5">شوف المميزات</a>
+    </div>
+  </div>
+  <div class="div-4">
+    <div class="div-5">
+      <div class="div-6">
+        <div class="div-7" aria-hidden="true"><span class="span-3"></span><span class="span-3"></span><span class="span-3"></span></div>
+        <span class="span-4" dir="ltr">Inlink-EG</span>
+      </div>
+      <div class="div-8">
+        <span class="span-5">Online</span>
+        <span class="span-6">Offline</span>
+      </div>
+      <div class="div-9">الحسابات والقيود</div>
+      <div class="div-9">المبيعات والمشتريات</div>
+      <div class="div-9">المخازن والأصناف</div>
+      <div class="div-9">التقارير</div>
+    </div>
+  </div>
+</section>
+
+
+<section id="sectors" class="sectors" aria-label="البرنامج لكل نشاط">
+  <div class="sectors-grid">
+    <a href="#contact" class="sector-card"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="#0E7C7B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 31a8 8 0 01-2-15.7 11 11 0 0126 0A8 8 0 0139 31v13H17V31zM17 38h22"/></svg><span class="sector-title">أفضل برامج<br>للمطاعم</span></a>
+    <a href="#contact" class="sector-card"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="#0E7C7B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 24v8M12 17v22M20 21v14M20 28h16M36 21v14M44 17v22M50 24v8"/></svg><span class="sector-title">أفضل برنامج<br>لصالات الجيم</span></a>
+    <a href="#contact" class="sector-card"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="#0E7C7B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 24v-3c0-2 5-3 5-8a5 5 0 10-10 0M28 24L6 40h44L28 24z"/></svg><span class="sector-title">أفضل برنامج<br>لمحلات الملابس</span></a>
+    <a href="#contact" class="sector-card"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="#0E7C7B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="12" width="38" height="9" rx="2"/><rect x="9" y="23" width="38" height="9" rx="2"/><rect x="9" y="34" width="38" height="9" rx="2"/></svg><span class="sector-title">أفضل برنامج<br>للمكتبات</span></a>
+  </div>
+</section>
+
+<section data-reveal id="services" class="section-3">
+  <div class="div-14">
+    <div class="div-15">
+      <h2 class="h2-1">خدماتنا</h2>
+      <p class="p-2">مش بنبيعلك برنامج ونمشي. الدعم جزء من الخدمة، وبنفضل معاك بعد التركيب عشان البرنامج يفضل مناسب لشغلك.</p>
+    </div>
+    <div class="div-16">
+      <div class="div-17"><span class="span-7">١</span><div><h3 class="h3-2">دعم على واتساب</h3><p class="p-4">اسأل وهتلاقي حد يرد عليك.</p></div></div>
+      <div class="div-17"><span class="span-7">٢</span><div><h3 class="h3-2">متابعة شهرية</h3><p class="p-4">بنراجع معاك الشغل كل شهر ونحل أي مشكلة.</p></div></div>
+      <div class="div-17"><span class="span-7">٣</span><div><h3 class="h3-2">تحديثات عند الطلب</h3><p class="p-4">محتاج حاجة جديدة في البرنامج؟ اطلبها ونضيفها.</p></div></div>
+      <div class="div-17"><span class="span-7">٤</span><div><h3 class="h3-2">خدمات ما بعد البيع</h3><p class="p-4">الدعم مكمّل بعد ما تستلم البرنامج.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section data-reveal id="products" class="section-2">
+  <div class="div-10">
+    <div class="div-11">
+      <h2 class="h2-1">منتجاتنا</h2>
+      <p class="p-2">برنامج الحسابات والإدارة الشامل، يغنيك عن الدفاتر والشيتات المتفرقة.</p>
+    </div>
+    <div class="div-12">
+      <div class="div-13">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26V10M13 26V4M20 26V16M27 26V8" fill="none" stroke="#0E7C7B" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3 class="h3-1">حسابات وتقارير</h3>
+        <p class="p-3">سجّل حركة الحسابات وطلّع التقارير اللي تعرّفك شغلك ماشي إزاي.</p>
+      </div>
+      <div class="div-13">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 9h22l-2 12H8L5 9zM5 9L4 5H2M11 27h.01M22 27h.01" fill="none" stroke="#0E7C7B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3 class="h3-1">مبيعات ومشتريات</h3>
+        <p class="p-3">فواتير البيع والشراء وحسابات العملاء والموردين منظمة وجاهزة.</p>
+      </div>
+      <div class="div-13">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12l12-7 12 7v14H4V12zM12 26V16h8v10" fill="none" stroke="#0E7C7B" stroke-width="2.6" stroke-linejoin="round"/></svg>
+        <h3 class="h3-1">مخازن وأصناف</h3>
+        <p class="p-3">تابع الأصناف والكميات وحركة المخزن أول بأول.</p>
+      </div>
+      <div class="div-13">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l10 4v8c0 6-4 10-10 12C10 26 6 22 6 16V8l10-4z" fill="none" stroke="#0E7C7B" stroke-width="2.6" stroke-linejoin="round"/></svg>
+        <h3 class="h3-1">أونلاين وأوفلاين</h3>
+        <p class="p-3">اشتغل في أي وقت، حتى لو النت قاطع.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section data-reveal id="partners" class="section-3">
+  <div class="div-10">
+    <div class="div-11">
+      <h2 class="h2-1">شركاء النجاح</h2>
+      <p class="p-2">الجهات والعملاء اللي بنشتغل معاهم.</p>
+    </div>
+    <div class="logo-grid">
+      <div class="partner-slot"><img src="logos/partner-01.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-02.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-03.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-04.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-05.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-06.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-07.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-08.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-09.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-10.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-11.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-12.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-13.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-14.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-15.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-16.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-17.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-18.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-19.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-20.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-21.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-22.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+      <div class="partner-slot"><img src="logos/partner-23.webp" alt="شعار أحد شركاء النجاح" loading="lazy" width="270" height="248"></div>
+    </div>
+  </div>
+</section>
+
+<section data-reveal id="guide" class="section-4">
+  <div class="div-10">
+    <h2 class="h2-1">دليل الاستخدام</h2>
+    <p class="p-2 guide-sub">ابدأ في ثلاث خطوات.</p>
+    <div class="div-18">
+      <div class="div-19"><h3 class="h3-3">١. كلمنا</h3><p class="p-5">قولنا نوع نشاطك وإيه اللي محتاجه.</p></div>
+      <div class="div-19"><h3 class="h3-3">٢. نجهزه لشغلك</h3><p class="p-5">بنظبط البرنامج على طريقة شغلك.</p></div>
+      <div class="div-19"><h3 class="h3-3">٣. نكمل معاك</h3><p class="p-5">دعم ومتابعة وتحديثات بعد ما تبدأ.</p></div>
+    </div>
+  </div>
+</section>
+
+<section data-reveal id="blog" class="section-2">
+  <div class="div-10">
+    <div class="div-11">
+      <h2 class="h2-1">المدونة</h2>
+      <p class="p-2">أخبار، ومنتجات جديدة، وعروض من Inlink-EG.</p>
+    </div>
+    <div class="blog-layout">
+      <div class="blog-posts">
+        <article class="post">
+          <img class="post-img" src="images/blog-news.webp" alt="أخبار Inlink-EG" loading="lazy" width="224" height="162">
+          <div class="post-body">
+            <span class="post-tag">أخبار</span>
+            <h3 class="post-title">أخبار Inlink-EG</h3>
+            <p class="post-text">[ملخص الخبر]</p>
+            <a class="post-more" href="#contact">اقرأ المزيد <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </article>
+        <article class="post">
+          <img class="post-img" src="images/blog-products.webp" alt="آخر منتجاتنا" loading="lazy" width="224" height="162">
+          <div class="post-body">
+            <span class="post-tag">منتجات</span>
+            <h3 class="post-title">آخر منتجاتنا</h3>
+            <p class="post-text">أجهزة وملحقات نقاط البيع: قارئ باركود، طابعة، درج كاشير وشاشة.</p>
+            <a class="post-more" href="#contact">اقرأ المزيد <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </article>
+        <article class="post">
+          <img class="post-img" src="images/blog-offers.webp" alt="عروض خاصة" loading="lazy" width="224" height="162">
+          <div class="post-body">
+            <span class="post-tag">عروض</span>
+            <h3 class="post-title">عروض خاصة</h3>
+            <p class="post-text">[تفاصيل العرض]</p>
+            <a class="post-more" href="#contact">اقرأ المزيد <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </article>
+      </div>
+      <aside class="blog-side" aria-label="الشريط الجانبي">
+        <div class="side-card">
+          <h3 class="side-title">تابعنا على فيسبوك</h3>
+          <div class="side-body">
+            <div class="fb-row"><span class="fb-badge"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.8.3-1.2 1.3-1.2H17V2h-2.6C11.4 2 10 3.700 10 6.200V8H8v3.300h2V22h4V11.300h2.700L17 8h-3z" fill="currentColor"/></svg></span><div><strong dir="ltr">Inlink Solutions</strong><div class="side-muted">أخبار وعروض أولًا بأول</div></div></div>
+            <a class="side-btn" href="https://www.facebook.com/InlinkSolutions" target="_blank" rel="noopener">تابع الصفحة</a>
+          </div>
+        </div>
+        <div class="side-card">
+          <h3 class="side-title">المنتجات المعروضة مؤخرًا</h3>
+          <div class="side-body">
+            <a class="mini-product" href="#contact"><span class="mini-thumb" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="4" y="6" width="20" height="13" rx="2" fill="none" stroke="#0E7C7B" stroke-width="2"/><path d="M10 24h8M14 19v5" stroke="#0E7C7B" stroke-width="2" stroke-linecap="round"/></svg></span><span><strong dir="ltr">All In One Package</strong><span class="side-muted">[السعر]</span></span></a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section data-reveal id="contact" class="section-3">
+  <div class="div-20">
+    <h2 class="h2-2">جاهز تنظم حساباتك؟</h2>
+    <p class="p-2">كلمنا على واتساب وهنرد عليك.</p>
+    <div class="div-21" dir="ltr" id="phone">01284039635</div>
+    <div class="div-22" id="contact-extra">بورسعيد، شارع الجمهورية وحافظ إبراهيم<br><a href="https://www.facebook.com/InlinkSolutions" target="_blank" rel="noopener" dir="ltr">facebook.com/InlinkSolutions</a></div>
+  </div>
+</section>
+
+<footer class="footer-1">
+  <span dir="ltr">Inlink-EG</span> — حلول برمجية · © <span id="year"></span> · جميع الحقوق محفوظة
+</footer>
+
+</div>
+<script src="script.js" defer></script>
+</body>
+</html>
